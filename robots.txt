@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prarikjan49-hub.github.io/formready/sitemap.xml
