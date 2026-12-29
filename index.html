@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="hi-Latn" translate="no">
+<html lang="en" translate="no">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -491,8 +491,8 @@ html[lang="hi"] th{letter-spacing:.02em}
       <a href="#faq">FAQ</a>
       <div class="lang-seg" role="group" aria-label="Bhasha chunein / Choose language">
         <button type="button" data-lang="hi" aria-pressed="false">हिंदी</button>
-        <button type="button" data-lang="hinglish" aria-pressed="true">Hinglish</button>
-        <button type="button" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="hinglish" aria-pressed="false">Hinglish</button>
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
       </div>
     </nav>
   </div>
@@ -2508,7 +2508,7 @@ $("onDate").value=localToday();
 
 
 /* ================= Language: Hindi (Hinglish) <-> English ================= */
-let lang="hinglish"; /* hi = Devanagari Hindi, hinglish = Roman Hindi, en = English */
+let lang="en"; /* hi = Devanagari Hindi, hinglish = Roman Hindi, en = English */
 const PHRASES=[
 /* Hero + header */
 ["Sarkari form ki photo.","Your government-form photo,"],["Exact size","exact size"],
@@ -2909,8 +2909,8 @@ const PHRASES=[
  "In bank forms the photo is 200 × 230 pixels, 20–50 KB and the signature is 140 × 60 pixels, 10–20 KB. The thumb impression is 240 × 240 pixels and the declaration 800 × 400 pixels. All these sizes are in the Bank option here."],
 /* Naye fix wale hisse */
 ["Privacy aur sampark","Privacy & contact"],
-["Aapki photo, signature aur PDF aapke device par hi banti hain — koi file server par upload nahi hoti, isliye hum aapki file dekh ya rakh hi nahi sakte. Login ya account bhi nahi hai. Sirf aapki bhasha (Hindi/English) ki pasand aapke browser me save hoti hai, taaki agli baar wahi bhasha khule.",
- "Your photo, signature and PDF are made on your device — no file is uploaded to a server, so we cannot see or keep your files. There is no login or account either. Only your language choice (Hindi/English) is saved in your browser, so the same language opens next time."],
+["Aapki photo, signature aur PDF aapke device par hi banti hain — koi file server par upload nahi hoti, isliye hum aapki file dekh ya rakh hi nahi sakte. Login ya account bhi nahi hai. Sirf aapki bhasha aur exam ki pasand aapke browser me save hoti hai, taaki agli baar wahi bhasha aur exam khule.",
+ "Your photo, signature and PDF are made on your device — no file is uploaded to a server, so we cannot see or keep your files. There is no login or account either. Only your language and exam choice are saved in your browser, so the same language and exam open next time."],
 ["Sampark aur sudhaar: agar kisi exam ka size galat lage, to pehle upar diye gaye official source link se apna notification check karein — wahi aakhri sach hai. Yeh website kisi sarkari vibhag se judi nahi hai aur form bharne ka kaam nahi karti; yeh sirf file ko sahi size me banati hai.",
  "Contact and corrections: if any exam size looks wrong, first check your notification through the official source links above — that is the final truth. This website is not affiliated with any government department and does not fill forms; it only makes your file in the right size."],
 ["Khaali kinare auto-crop karein","Auto-crop empty borders"],
@@ -3709,7 +3709,7 @@ new MutationObserver(mutations=>{
 }).observe(document.body,{childList:true,subtree:true,characterData:true,
   attributes:true,attributeFilter:["placeholder","aria-label","alt","title"]});
 function setLang(next,save){
-  lang=(next==="en"||next==="hi")?next:"hinglish";
+  lang=(next==="en"||next==="hi"||next==="hinglish")?next:"en";
   document.documentElement.lang=lang==="hi"?"hi":lang==="en"?"en":"hi-Latn";
   document.querySelectorAll(".lang-seg button").forEach(b=>
     b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));
@@ -3738,8 +3738,10 @@ try{
 renderDocs();applySpec();
 try{
   const savedLang=localStorage.getItem("formready-lang");
-  if(savedLang==="en"||savedLang==="hi")setLang(savedLang,false);
-}catch(e){}
+  /* Pehli baar (koi saved pasand nahi) English select rahegi;
+     baad me user ki chuni hui bhasha hi khulegi. */
+  setLang((savedLang==="en"||savedLang==="hi"||savedLang==="hinglish")?savedLang:"en",false);
+}catch(e){setLang("en",false);}
 </script>
 </body>
 </html>
