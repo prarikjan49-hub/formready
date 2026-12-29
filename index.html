@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" translate="no">
+<html lang="hi-Latn" translate="no">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -7,7 +7,7 @@
 <meta name="google" content="notranslate" />
 <title>SSC, Railway, Bank Photo &amp; Signature Resize Online Free | FormReady</title>
 <meta name="description" content="Resize photo &amp; signature online free for SSC, RRB Railway, Bank, UPSC, NEET/JEE &amp; PAN — exact pixel &amp; KB size (20KB, 50KB), high quality, no login." />
-<meta name="keywords" content="photo resize online, signature resize, ssc signature size, rrb signature size, railway photo size, bank photo size 200x230, photo 20kb, photo 50kb, signature 10kb, passport size photo online, sarkari form photo resize, upsc photo size, neet photo size, pan card photo size, compress photo to kb, jpg converter, merge pdf, compress pdf" />
+<meta name="keywords" content="photo resize online, signature resize, ssc signature size, rrb signature size, railway photo size, bank photo size 200x230, photo 20kb, photo 50kb, signature 10kb, passport size photo online, sarkari form photo resize, upsc photo size, neet photo size, pan card photo size, compress photo to kb, jpg converter, merge pdf, compress pdf, whatsapp dp size, whatsapp status photo, aadhaar photo print, pan card photo, passport size photo sheet, resume maker hindi english" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <meta name="author" content="FormReady" />
@@ -66,7 +66,10 @@
         "PNG/WebP to JPG converter",
         "Photo + signature in one file",
         "Photo to PDF, merge PDF and compress PDF to KB",
-        "Age calculator for government forms"
+        "Age calculator for government forms",
+        "WhatsApp DP and status photo with blur background",
+        "Aadhaar and PAN photo crop with passport size print sheet",
+        "One-page resume maker in Hindi and English with PDF download"
       ],
       "description": "Resize photo and signature online free for SSC, Railway, Bank, UPSC, NEET/JEE and PAN forms in the exact pixel and KB size, in high quality and without login. Files are made on your own device."
     },
@@ -456,6 +459,26 @@ footer.site .foot-links a:hover{color:var(--blue)}
   padding:16px 18px;margin:18px auto;max-width:760px;font-weight:600}
 .age-out{font-size:1.14rem;font-weight:700;margin-top:15px}
 .age-out .sub{display:block;font-size:.94rem;font-weight:500;color:var(--muted)}
+textarea.textin{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+  background:var(--surface);color:var(--ink);font:inherit;resize:vertical;min-height:76px}
+textarea.textin:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.mini-preview.tall{max-height:440px;margin-left:auto;margin-right:auto}
+.preview-center{text-align:center}
+.resume-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:860px){.resume-grid{grid-template-columns:1fr}}
+.resume-form{display:grid;gap:13px}
+.resume-preview{border:1px solid var(--line);border-radius:12px;padding:26px 24px;background:#fff;
+  min-height:420px;box-shadow:0 8px 26px rgba(15,42,74,.07);overflow-wrap:anywhere}
+.resume-preview .r-name{font-size:1.55rem;font-weight:700;color:var(--navy);line-height:1.2;margin:0}
+.resume-preview .r-title{color:var(--blue);font-weight:700;margin:3px 0 0}
+.resume-preview .r-contact{color:var(--slate);font-size:.9rem;margin:7px 0 0}
+.resume-preview .r-rule{height:3px;background:var(--amber);border-radius:2px;margin:14px 0 4px}
+.resume-preview h3{font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);
+  margin:16px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.resume-preview p,.resume-preview li{font-size:.93rem;color:#24384E;line-height:1.55}
+.resume-preview p{margin:0}
+.resume-preview ul{margin:0;padding-left:18px}
+.resume-preview .r-empty{color:var(--muted);text-align:center;padding:70px 12px;font-weight:600}
 .hidden{display:none!important}
 @media(max-width:640px){
   tbody tr{display:block;padding:11px 0;border-bottom:1px solid var(--line)}
@@ -491,8 +514,8 @@ html[lang="hi"] th{letter-spacing:.02em}
       <a href="#faq">FAQ</a>
       <div class="lang-seg" role="group" aria-label="Bhasha chunein / Choose language">
         <button type="button" data-lang="hi" aria-pressed="false">हिंदी</button>
-        <button type="button" data-lang="hinglish" aria-pressed="false">Hinglish</button>
-        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="hinglish" aria-pressed="true">Hinglish</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
       </div>
     </nav>
   </div>
@@ -636,7 +659,7 @@ html[lang="hi"] th{letter-spacing:.02em}
   <div class="app" id="tools">
     <div class="tools-head">
       <h2>Aur kaam ke tools</h2>
-      <p>Exact KB, JPG converter, PDF aur umar — jo kaam hai, woh tool chunein. Sab kuch free hai, login nahi chahiye.</p>
+      <p>WhatsApp DP, Aadhaar/PAN photo, resume, Exact KB, PDF aur umar — jo kaam hai, woh tool chunein. Sab kuch free hai, login nahi chahiye.</p>
     </div>
     <div class="tools-grid" id="toolnav" role="tablist" aria-label="Tool chunein"></div>
 
@@ -790,6 +813,126 @@ html[lang="hi"] th{letter-spacing:.02em}
         </div>
         <div class="age-out" id="ageOut" aria-live="polite"></div>
       </section>
+      <!-- ============ WHATSAPP DP / STATUS ============ -->
+      <section class="panel card" id="panel-whatsapp" role="tabpanel">
+        <div class="panel-head"><h2>WhatsApp DP / Status <span class="en">/ Photo poori dikhe, kate nahi</span></h2></div>
+        <p class="panel-sub">Photo upload karein — DP (1:1) ya Status (9:16) size me taiyaar ho jayegi. Khali jagah par wahi photo blur karke bhari jati hai, isliye chehra ya photo ka koi hissa kat-ta nahi.</p>
+        <div class="drop" data-drop="whatsapp">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 16V4m0 0l-4.5 4.5M12 4l4.5 4.5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></div>
+          <div class="big">Photo chunein</div><div class="small">JPG, PNG ya WebP — gallery ya camera se</div>
+        </div>
+        <input type="file" id="waFile" accept="image/*" class="hidden">
+        <div id="waBody" class="hidden" style="margin-top:18px">
+          <div class="grid2">
+            <div class="ctl"><label for="waSize">Kya banana hai?</label>
+              <select class="textin" id="waSize">
+                <option value="dp">DP photo — chaukor 1080 × 1080</option>
+                <option value="status">Status photo — lambi 1080 × 1920</option>
+              </select></div>
+            <div class="ctl"><label for="waBg">Khali jagah me kya ho?</label>
+              <select class="textin" id="waBg">
+                <option value="blur">Blur background — photo poori dikhegi</option>
+                <option value="crop">Poori screen bharein — kinare kat sakte hain</option>
+                <option value="white">Safed background</option>
+                <option value="black">Kaala background</option>
+              </select></div>
+            <div class="ctl"><label for="waZoom">Photo kitni badi ho?</label>
+              <input type="range" id="waZoom" min="60" max="220" value="100"></div>
+            <div class="ctl"><label for="waBlur">Blur kitna ho?</label>
+              <input type="range" id="waBlur" min="4" max="60" value="28"></div>
+            <div class="ctl"><label for="waY">Photo upar-neeche karein</label>
+              <input type="range" id="waY" min="-50" max="50" value="0"></div>
+          </div>
+          <div class="preview-center"><img class="mini-preview tall" id="waPreview" alt="WhatsApp photo ka preview"></div>
+          <p class="status" id="waStatus" aria-live="polite"></p>
+          <button class="btn primary" id="waDownload" type="button" disabled>Download karein (JPG)</button>
+          <p class="download-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Bilkul free · Login nahi · Photo device me hi rehti hai</p>
+        </div>
+      </section>
+
+      <!-- ============ AADHAAR / PAN PHOTO ============ -->
+      <section class="panel card" id="panel-idphoto" role="tabpanel">
+        <div class="panel-head"><h2>Aadhaar / PAN Photo <span class="en">/ Crop aur print size</span></h2></div>
+        <p class="panel-sub">Apni photo ko passport ya PAN size me crop karein, ya print shop ke liye ek sheet par kai photo banayein. Dhyaan dein: yeh tool Aadhaar ya PAN card nahi banata — sirf aapki photo ko sahi size me karta hai.</p>
+        <div class="drop" data-drop="idphoto">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 16V4m0 0l-4.5 4.5M12 4l4.5 4.5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></div>
+          <div class="big">Photo chunein</div><div class="small">Chehra saaf dikhne wali photo best rahegi</div>
+        </div>
+        <input type="file" id="idFile" accept="image/*" class="hidden">
+        <div id="idBody" class="hidden" style="margin-top:18px">
+          <div class="grid2">
+            <div class="ctl"><label for="idOut">Kya banana hai?</label>
+              <select class="textin" id="idOut">
+                <option value="passport">Ek passport photo — 3.5 × 4.5 cm</option>
+                <option value="pan">Ek PAN size photo — 2.5 × 3.5 cm</option>
+                <option value="sheet4x6">Print sheet 4 × 6 inch — 8 passport photo</option>
+                <option value="sheetA4">Print sheet A4 — 20 passport photo</option>
+              </select></div>
+            <div class="ctl"><label for="idZoom">Chehra kitna bada ho?</label>
+              <input type="range" id="idZoom" min="100" max="260" value="100"></div>
+            <div class="ctl"><label for="idX">Photo daayein-baayein karein</label>
+              <input type="range" id="idX" min="-50" max="50" value="0"></div>
+            <div class="ctl"><label for="idY">Photo upar-neeche karein</label>
+              <input type="range" id="idY" min="-50" max="50" value="0"></div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="idWhite">
+            <span>Background safed karein<span class="hint">Plain background wali photo par sabse achha kaam karta hai</span></span>
+          </label>
+          <div class="preview-center"><img class="mini-preview tall" id="idPreview" alt="Taiyaar photo ya print sheet ka preview"></div>
+          <p class="status" id="idStatus" aria-live="polite"></p>
+          <button class="btn primary" id="idDownload" type="button" disabled>Download karein (JPG)</button>
+          <p class="download-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Bilkul free · Login nahi · Photo device me hi rehti hai</p>
+        </div>
+      </section>
+
+      <!-- ============ RESUME MAKER ============ -->
+      <section class="panel card" id="panel-resume" role="tabpanel">
+        <div class="panel-head"><h2>Resume Maker <span class="en">/ Ek page ka resume, PDF me</span></h2></div>
+        <p class="panel-sub">Neeche apni jaankari bharein — saath me resume banta dikhega. Taiyaar hone par PDF download karke print kar sakte hain ya WhatsApp par bhej sakte hain.</p>
+        <div class="resume-grid">
+          <div class="resume-form">
+            <div class="grid2">
+              <div class="ctl"><label for="rsName">Poora naam *</label>
+                <input class="textin" id="rsName" type="text" placeholder="Apna poora naam likhein" autocomplete="name"></div>
+              <div class="ctl"><label for="rsTitle">Kaam / Job title</label>
+                <input class="textin" id="rsTitle" type="text" placeholder="Jaise: Sales Executive"></div>
+              <div class="ctl"><label for="rsPhone">Mobile number</label>
+                <input class="textin" id="rsPhone" type="tel" placeholder="10 ank ka mobile number" autocomplete="tel"></div>
+              <div class="ctl"><label for="rsEmail">Email</label>
+                <input class="textin" id="rsEmail" type="email" placeholder="Aapka email" autocomplete="email"></div>
+              <div class="ctl"><label for="rsCity">Sheher</label>
+                <input class="textin" id="rsCity" type="text" placeholder="Jaise: Lucknow, UP"></div>
+              <div class="ctl"><label for="rsLang">Resume ki bhasha</label>
+                <select class="textin" id="rsLang">
+                  <option value="en">English</option>
+                  <option value="hi">हिंदी</option>
+                  <option value="hinglish">Hinglish</option>
+                </select></div>
+            </div>
+            <div class="ctl"><label for="rsSummary">Apne baare me <span class="hint">(2-3 line)</span></label>
+              <textarea class="textin" id="rsSummary" rows="3" placeholder="Apne kaam aur tajurbe ke baare me 2-3 line likhein"></textarea></div>
+            <div class="ctl"><label for="rsEducation">Padhai <span class="hint">(har line me ek)</span></label>
+              <textarea class="textin" id="rsEducation" rows="3" placeholder="Jaise: 12th Pass — 2024"></textarea></div>
+            <div class="ctl"><label for="rsExperience">Kaam ka anubhav <span class="hint">(har line me ek)</span></label>
+              <textarea class="textin" id="rsExperience" rows="3" placeholder="Jaise: Dukaan par sales ka kaam — 2 saal"></textarea></div>
+            <div class="grid2">
+              <div class="ctl"><label for="rsSkills">Skills <span class="hint">(comma se alag karein)</span></label>
+                <input class="textin" id="rsSkills" type="text" placeholder="Jaise: Computer, Tally, Driving"></div>
+              <div class="ctl"><label for="rsLanguages">Bhashayein</label>
+                <input class="textin" id="rsLanguages" type="text" placeholder="Jaise: Hindi, English"></div>
+            </div>
+            <p class="status" id="rsStatus" aria-live="polite"></p>
+            <div class="btnrow">
+              <button class="btn primary" id="rsDownload" type="button">Resume PDF download karein</button>
+            </div>
+            <p class="download-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Bilkul free · Login nahi · Jaankari device me hi rehti hai</p>
+          </div>
+          <div>
+            <div class="resume-preview no-i18n" id="rsPreview" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
     </div>
   </div>
 
@@ -866,6 +1009,9 @@ html[lang="hi"] th{letter-spacing:.02em}
       <a href="#tools" data-tool-link="merge">Merge PDF</a>
       <a href="#tools" data-tool-link="pdfkb">Compress PDF</a>
       <a href="#tools" data-tool-link="age">Age Calculator</a>
+      <a href="#tools" data-tool-link="whatsapp">WhatsApp DP / Status</a>
+      <a href="#tools" data-tool-link="idphoto">Aadhaar / PAN Photo</a>
+      <a href="#tools" data-tool-link="resume">Resume Maker</a>
       <a href="#size-table">Size chart</a>
       <a href="#faq">FAQ</a>
       <a href="#privacy">Privacy aur sampark</a>
@@ -1192,11 +1338,17 @@ const ICONS={
   jpgpdf:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/>',
   merge:'<path d="M8 3h7l4 4v14H8z"/><path d="M15 3v4h4M5 7v13a1 1 0 0 0 1 1h2"/>',
   pdfkb:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 13h5m-2.5-2.5L15 13l-2.5 2.5"/>',
-  age:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'
+  age:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  whatsapp:'<path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/>',
+  idphoto:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 16.5c.6-1.5 1.6-2.2 2.7-2.2s2.1.7 2.7 2.2M14.5 9.5H18M14.5 13H18"/>',
+  resume:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 15.5h5M10 19h3"/>'
 };
 /* Har tool ek card: icon, naam, ek line me kaam, category.
    Upar wale filter se card chhante ja sakte hain. */
 const TOOLS=[
+  ["whatsapp","WhatsApp DP / Status","DP ya Status size me photo — blur background ke saath, photo kate nahi.","photo","#E2F5E9","#128C4B"],
+  ["idphoto","Aadhaar / PAN Photo","Passport ya PAN size me crop, ya ek sheet par 8-20 photo.","photo","#FFF1D6","#B45309"],
+  ["resume","Resume Maker","Ek page ka saaf resume Hindi ya English me — PDF download karein.","more","#E6EFF8","#175FA6"],
   ["kb","Exact KB","Photo ko form me maange gaye KB me karein, quality bachakar.","photo","#E6EFF8","#33546E"],
   ["convert","JPG Converter","PNG, WebP ya koi bhi photo high quality JPG me badlein.","photo","#E4EAF6","#3D5A99"],
   ["bg","White Background","Background saaf karke safed karein, ya transparent PNG lein.","photo","#ECE7FB","#6D28D9"],
@@ -2507,8 +2659,322 @@ $("onDate").value=localToday();
 ["dob","onDate","ageMin","ageMax"].forEach(id=>$(id).addEventListener("input",ageCalc));
 
 
+/* ================= WhatsApp DP / Status ================= */
+let waState=null,waSeq=0,waTimer=null;
+wireDrop("whatsapp","waFile",async files=>{
+  $("waBody").classList.remove("hidden");
+  if(tooBig(files[0],25)){errText($("waStatus"),"Yeh photo bahut badi hai ("+fmtKB(files[0].size)+"). 25 MB se chhoti photo chunein.");return;}
+  try{
+    const bmp=await loadBitmap(files[0]);
+    waState={bmp,file:files[0],blob:null};
+    waProcess();
+  }catch(e){errText($("waStatus"),"Photo nahi khuli. Doosri photo try karein.");}
+});
+function drawCover(ctx,img,W,H,zoom,offY){
+  const iw=bmpW(img),ih=bmpH(img);
+  const sc=Math.max(W/iw,H/ih)*(zoom||1);
+  const dw=iw*sc,dh=ih*sc;
+  const dx=(W-dw)/2,dy=(H-dh)*(0.5+(offY||0)/100);
+  ctx.drawImage(img,dx,dy,dw,dh);
+  return {dw:dw,dh:dh,dx:dx,dy:dy};
+}
+async function waProcess(){
+  if(!waState)return;
+  const seq=++waSeq;$("waDownload").disabled=true;
+  const status=$("waSize").value==="status";
+  const W=1080,H=status?1920:1080;
+  const mode=$("waBg").value;
+  const zoom=(+$("waZoom").value||100)/100;
+  const offY=+$("waY").value||0;
+  $("waBlur").disabled=mode!=="blur";
+  const c=newCanvas(W,H),ctx=smoothCtx(c);
+  if(mode==="blur"){
+    /* Pehle wahi photo poori screen par, chhota karke bada karne se
+       naram blur banta hai — har browser me chalta hai. */
+    const blurAmt=Math.max(4,+$("waBlur").value||28);
+    const smallW=Math.max(12,Math.round(2200/blurAmt));
+    const small=newCanvas(smallW,Math.max(12,Math.round(smallW*H/W)));
+    drawCover(smoothCtx(small),waState.bmp,small.width,small.height,1.08,0);
+    ctx.drawImage(small,0,0,W,H);
+    ctx.fillStyle="rgba(10,25,45,0.10)";ctx.fillRect(0,0,W,H);
+    /* Asli photo poori (bina kate) beech me */
+    const iw=bmpW(waState.bmp),ih=bmpH(waState.bmp);
+    const sc=Math.min(W/iw,H/ih)*zoom;
+    const dw=iw*sc,dh=ih*sc;
+    ctx.save();
+    ctx.shadowColor="rgba(0,0,0,0.28)";ctx.shadowBlur=36;ctx.shadowOffsetY=8;
+    ctx.drawImage(waState.bmp,(W-dw)/2,(H-dh)*(0.5+offY/100),dw,dh);
+    ctx.restore();
+  }else if(mode==="crop"){
+    drawCover(ctx,waState.bmp,W,H,zoom,offY);
+  }else{
+    ctx.fillStyle=mode==="black"?"#000000":"#ffffff";ctx.fillRect(0,0,W,H);
+    const iw=bmpW(waState.bmp),ih=bmpH(waState.bmp);
+    const sc=Math.min(W/iw,H/ih)*zoom;
+    const dw=iw*sc,dh=ih*sc;
+    ctx.drawImage(waState.bmp,(W-dw)/2,(H-dh)*(0.5+offY/100),dw,dh);
+  }
+  const blob=await canvasBlob(c,"image/jpeg",0.92);
+  if(seq!==waSeq||!blob)return;
+  waState.blob=blob;waState.status=status;
+  setPreview($("waPreview"),blob);
+  $("waDownload").disabled=false;
+  okText($("waStatus"),"Taiyaar hai — "+(status?"Status":"DP")+" size "+W+" × "+H+" pixel, JPG, "+fmtKB(blob.size)+
+    ". Download karke WhatsApp par laga dein.");
+}
+["waSize","waBg","waZoom","waBlur","waY"].forEach(id=>$(id).addEventListener("input",()=>{
+  clearTimeout(waTimer);waTimer=setTimeout(waProcess,160);
+}));
+$("waDownload").addEventListener("click",()=>{
+  if(waState&&waState.blob)
+    downloadBlob(waState.blob,waState.status?"whatsapp-status.jpg":"whatsapp-dp.jpg");
+});
+
+/* ================= Aadhaar / PAN photo + print sheet ================= */
+let idState=null,idSeq=0,idTimer=null;
+wireDrop("idphoto","idFile",async files=>{
+  $("idBody").classList.remove("hidden");
+  if(tooBig(files[0],25)){errText($("idStatus"),"Yeh photo bahut badi hai ("+fmtKB(files[0].size)+"). 25 MB se chhoti photo chunein.");return;}
+  try{
+    const bmp=await loadBitmap(files[0]);
+    idState={bmp,file:files[0],blob:null,white:null,out:"passport"};
+    idProcess();
+  }catch(e){errText($("idStatus"),"Photo nahi khuli. Doosri photo try karein.");}
+});
+function idSingleCanvas(src,tw,th){
+  const zoom=(+$("idZoom").value||100)/100;
+  const ox=+$("idX").value||0,oy=+$("idY").value||0;
+  const c=newCanvas(tw,th),ctx=smoothCtx(c);
+  ctx.fillStyle="#ffffff";ctx.fillRect(0,0,tw,th);
+  const iw=bmpW(src),ih=bmpH(src);
+  const sc=Math.max(tw/iw,th/ih)*zoom;
+  const dw=iw*sc,dh=ih*sc;
+  ctx.drawImage(src,(tw-dw)*(0.5+ox/100),(th-dh)*(0.5+oy/100),dw,dh);
+  return c;
+}
+function idSheetCanvas(single,W,H,cols,rows){
+  const c=newCanvas(W,H),ctx=smoothCtx(c);
+  ctx.fillStyle="#ffffff";ctx.fillRect(0,0,W,H);
+  const pw=single.width,ph=single.height;
+  const gapX=(W-cols*pw)/(cols+1),gapY=(H-rows*ph)/(rows+1);
+  ctx.strokeStyle="#C7D3E2";ctx.lineWidth=2;
+  for(let r=0;r<rows;r++)for(let col=0;col<cols;col++){
+    const x=gapX+(pw+gapX)*col,y=gapY+(ph+gapY)*r;
+    ctx.drawImage(single,x,y);
+    ctx.strokeRect(x+1,y+1,pw-2,ph-2);
+  }
+  return c;
+}
+async function idProcess(){
+  if(!idState)return;
+  const seq=++idSeq;$("idDownload").disabled=true;
+  let src=idState.bmp;
+  if($("idWhite").checked){
+    if(!idState.white)idState.white=whitenCanvas(idState.bmp,34,false);
+    src=idState.white;
+  }
+  const out=$("idOut").value;
+  let canvas,note;
+  if(out==="pan"){
+    canvas=idSingleCanvas(src,295,413);
+    note="PAN size photo taiyaar hai — 2.5 × 3.5 cm (295 × 413 pixel)";
+  }else if(out==="sheet4x6"){
+    canvas=idSheetCanvas(idSingleCanvas(src,413,531),1800,1200,4,2);
+    note="Print sheet taiyaar hai — 4 × 6 inch par 8 passport photo";
+  }else if(out==="sheetA4"){
+    canvas=idSheetCanvas(idSingleCanvas(src,413,531),2480,3508,4,5);
+    note="Print sheet taiyaar hai — A4 par 20 passport photo";
+  }else{
+    canvas=idSingleCanvas(src,413,531);
+    note="Passport photo taiyaar hai — 3.5 × 4.5 cm (413 × 531 pixel)";
+  }
+  const blob=await canvasBlob(canvas,"image/jpeg",0.94);
+  if(seq!==idSeq||!blob)return;
+  idState.blob=blob;idState.out=out;
+  setPreview($("idPreview"),blob);
+  $("idDownload").disabled=false;
+  okText($("idStatus"),note+", JPG, "+fmtKB(blob.size)+". "+
+    (out.indexOf("sheet")===0?
+      "Print shop par sheet ka size bata dein — halki line par kaatne se har photo sahi size ki niklegi.":
+      "Chehra beech me na ho to upar wale slider se theek kar lein."));
+}
+["idOut","idZoom","idX","idY","idWhite"].forEach(id=>$(id).addEventListener("input",()=>{
+  clearTimeout(idTimer);idTimer=setTimeout(idProcess,180);
+}));
+$("idDownload").addEventListener("click",()=>{
+  if(!idState||!idState.blob)return;
+  const names={passport:"passport-photo.jpg",pan:"pan-photo.jpg",
+    sheet4x6:"passport-sheet-4x6.jpg",sheetA4:"passport-sheet-a4.jpg"};
+  downloadBlob(idState.blob,names[idState.out]||"passport-photo.jpg");
+});
+
+/* ================= Resume maker ================= */
+const RS_HEADINGS={
+  en:{summary:"About Me",education:"Education",experience:"Work Experience",
+      skills:"Skills",languages:"Languages",
+      empty:"Write your name and details — your resume will appear here."},
+  hi:{summary:"मेरे बारे में",education:"पढ़ाई",experience:"काम का अनुभव",
+      skills:"कौशल (Skills)",languages:"भाषाएँ",
+      empty:"अपना नाम और जानकारी लिखें — आपका रिज़्यूमे यहाँ दिखेगा।"},
+  hinglish:{summary:"Mere baare me",education:"Padhai",experience:"Kaam ka anubhav",
+      skills:"Skills",languages:"Bhashayein",
+      empty:"Apna naam aur jaankari likhein — aapka resume yahan dikhega."}
+};
+function escHtml(t){
+  return String(t).replace(/[&<>"']/g,ch=>
+    ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+function rsData(){
+  const lines=id=>$(id).value.split("\n").map(x=>x.trim()).filter(Boolean);
+  return {
+    name:$("rsName").value.trim(),title:$("rsTitle").value.trim(),
+    phone:$("rsPhone").value.trim(),email:$("rsEmail").value.trim(),
+    city:$("rsCity").value.trim(),summary:$("rsSummary").value.trim(),
+    education:lines("rsEducation"),experience:lines("rsExperience"),
+    skills:$("rsSkills").value.trim(),languages:$("rsLanguages").value.trim(),
+    lang:$("rsLang").value
+  };
+}
+function resumePreview(){
+  const d=rsData(),h=RS_HEADINGS[d.lang]||RS_HEADINGS.en;
+  const box=$("rsPreview");
+  if(!d.name&&!d.title&&!d.summary&&!d.education.length&&!d.experience.length){
+    box.innerHTML='<p class="r-empty">'+escHtml((RS_HEADINGS[lang]||h).empty)+'</p>';
+    return;
+  }
+  const contact=[d.phone,d.email,d.city].filter(Boolean).join("  ·  ");
+  let html="";
+  if(d.name)html+='<p class="r-name">'+escHtml(d.name)+'</p>';
+  if(d.title)html+='<p class="r-title">'+escHtml(d.title)+'</p>';
+  if(contact)html+='<p class="r-contact">'+escHtml(contact)+'</p>';
+  html+='<div class="r-rule"></div>';
+  const section=(title,inner)=>{if(inner)html+='<h3>'+escHtml(title)+'</h3>'+inner;};
+  const bullets=arr=>arr.length?
+    '<ul>'+arr.map(x=>'<li>'+escHtml(x)+'</li>').join("")+'</ul>':"";
+  section(h.summary,d.summary?'<p>'+escHtml(d.summary)+'</p>':"");
+  section(h.education,bullets(d.education));
+  section(h.experience,bullets(d.experience));
+  section(h.skills,d.skills?'<p>'+escHtml(d.skills)+'</p>':"");
+  section(h.languages,d.languages?'<p>'+escHtml(d.languages)+'</p>':"");
+  box.innerHTML=html;
+}
+["rsName","rsTitle","rsPhone","rsEmail","rsCity","rsSummary","rsEducation",
+ "rsExperience","rsSkills","rsLanguages","rsLang"].forEach(id=>
+  $(id).addEventListener("input",resumePreview));
+let rsLangTouched=false;
+$("rsLang").addEventListener("change",()=>{rsLangTouched=true;});
+function rsWrap(ctx,text,maxW){
+  const out=[];
+  String(text).split("\n").forEach(para=>{
+    const words=para.trim().split(/\s+/).filter(Boolean);
+    if(!words.length)return;
+    let line="";
+    words.forEach(word=>{
+      while(ctx.measureText(word).width>maxW&&word.length>1){
+        let cut=word.length-1;
+        while(cut>1&&ctx.measureText(word.slice(0,cut)).width>maxW)cut--;
+        if(line){out.push(line);line="";}
+        out.push(word.slice(0,cut));word=word.slice(cut);
+      }
+      const trial=line?line+" "+word:word;
+      if(ctx.measureText(trial).width<=maxW)line=trial;
+      else{out.push(line);line=word;}
+    });
+    if(line)out.push(line);
+  });
+  return out;
+}
+function rsCanvas(d,scale){
+  const W=1654,H=2339,M=130;
+  const c=newCanvas(W,H),ctx=c.getContext("2d");
+  ctx.fillStyle="#ffffff";ctx.fillRect(0,0,W,H);
+  ctx.textBaseline="top";
+  const font=(weight,size)=>weight+" "+Math.round(size*scale)+
+    'px "Plus Jakarta Sans","Noto Sans Devanagari",system-ui,sans-serif';
+  const h=RS_HEADINGS[d.lang]||RS_HEADINGS.en;
+  let y=M;
+  const maxW=W-2*M;
+  ctx.fillStyle="#0E2A47";ctx.font=font("700",66);
+  rsWrap(ctx,d.name,maxW).forEach(line=>{ctx.fillText(line,M,y);y+=Math.round(80*scale);});
+  if(d.title){
+    ctx.fillStyle="#175FA6";ctx.font=font("700",36);
+    rsWrap(ctx,d.title,maxW).forEach(line=>{ctx.fillText(line,M,y);y+=Math.round(48*scale);});
+  }
+  const contact=[d.phone,d.email,d.city].filter(Boolean).join("  ·  ");
+  if(contact){
+    y+=Math.round(8*scale);
+    ctx.fillStyle="#46586B";ctx.font=font("500",30);
+    rsWrap(ctx,contact,maxW).forEach(line=>{ctx.fillText(line,M,y);y+=Math.round(42*scale);});
+  }
+  y+=Math.round(18*scale);
+  ctx.fillStyle="#E39A2D";ctx.fillRect(M,y,maxW,6);
+  y+=Math.round(30*scale);
+  const body=(text,bullet)=>{
+    ctx.fillStyle="#24384E";ctx.font=font("400",31);
+    const indent=bullet?34:0;
+    rsWrap(ctx,text,maxW-indent).forEach((line,i)=>{
+      if(bullet&&i===0){ctx.fillStyle="#175FA6";ctx.fillText("•",M,y);ctx.fillStyle="#24384E";}
+      ctx.fillText(line,M+indent,y);
+      y+=Math.round(44*scale);
+    });
+  };
+  const section=(title,fill)=>{
+    if(!fill)return;
+    y+=Math.round(22*scale);
+    ctx.fillStyle="#0E2A47";ctx.font=font("700",32);
+    ctx.fillText(d.lang==="en"?title.toUpperCase():title,M,y);
+    y+=Math.round(46*scale);
+    ctx.fillStyle="#DEE6EF";ctx.fillRect(M,y,maxW,2);
+    y+=Math.round(16*scale);
+    fill();
+  };
+  section(h.summary,d.summary?()=>body(d.summary,false):null);
+  section(h.education,d.education.length?()=>d.education.forEach(x=>body(x,true)):null);
+  section(h.experience,d.experience.length?()=>d.experience.forEach(x=>body(x,true)):null);
+  section(h.skills,d.skills?()=>body(d.skills,false):null);
+  section(h.languages,d.languages?()=>body(d.languages,false):null);
+  return {canvas:c,endY:y,limit:H-M};
+}
+$("rsDownload").addEventListener("click",async()=>{
+  const st=$("rsStatus"),d=rsData();
+  if(!d.name){
+    errText(st,"Pehle apna poora naam likhein — bina naam ke resume nahi banega.");
+    $("rsName").focus();return;
+  }
+  if($("rsDownload").disabled)return;$("rsDownload").disabled=true;
+  try{
+    okText(st,"Resume PDF ban rahi hai…");
+    if(!await pdfLibReady(st))return;
+    let made=null;
+    for(const scale of [1,0.94,0.88,0.82,0.76,0.70]){
+      made=rsCanvas(d,scale);
+      if(made.endY<=made.limit)break;
+    }
+    const overflow=made.endY>made.limit;
+    const jpg=await canvasBlob(made.canvas,"image/jpeg",0.94);
+    const {PDFDocument}=window.PDFLib;
+    const pdf=await PDFDocument.create();
+    const img=await pdf.embedJpg(await jpg.arrayBuffer());
+    const page=pdf.addPage([595.28,841.89]);
+    page.drawImage(img,{x:0,y:0,width:595.28,height:841.89});
+    const bytes=await pdf.save();
+    const safe=d.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+    downloadBlob(new Blob([bytes],{type:"application/pdf"}),
+      (safe?safe+"-resume":"resume")+".pdf");
+    if(overflow){
+      st.className="status fail";
+      st.textContent="Resume PDF download ho gayi ("+fmtKB(bytes.length)+"), par jaankari ek page se zyada thi — kuch hissa kat gaya hoga. Thoda kam likhkar dobara banayein.";
+    }else{
+      st.className="status pass";
+      st.textContent="✓ Resume taiyaar hai — ek page ki PDF ("+fmtKB(bytes.length)+") download ho gayi. Ise print kar sakte hain ya WhatsApp par bhej sakte hain.";
+    }
+  }catch(e){
+    errText(st,"Resume PDF nahi bani. Dobara try karein.");
+  }finally{$("rsDownload").disabled=false;}
+});
+
 /* ================= Language: Hindi (Hinglish) <-> English ================= */
-let lang="en"; /* hi = Devanagari Hindi, hinglish = Roman Hindi, en = English */
+let lang="hinglish"; /* hi = Devanagari Hindi, hinglish = Roman Hindi, en = English */
 const PHRASES=[
 /* Hero + header */
 ["Sarkari form ki photo.","Your government-form photo,"],["Exact size","exact size"],
@@ -3123,6 +3589,91 @@ PHRASES.push(
  "Minimum age is larger than maximum age — correct both and try again."]
 );
 PHRASES.push(["Photo-Signature banayein (upar wala tool)","Make photo & signature (tool at the top)"]);
+PHRASES.push(
+["WhatsApp DP, Aadhaar/PAN photo, resume, Exact KB, PDF aur umar — jo kaam hai, woh tool chunein. Sab kuch free hai, login nahi chahiye.",
+ "WhatsApp DP, Aadhaar/PAN photo, resume, Exact KB, PDF and age — choose the tool for your work. Everything is free, no login needed."],
+["DP ya Status size me photo — blur background ke saath, photo kate nahi.",
+ "Photo in DP or Status size — with a blur background, nothing gets cut."],
+["Passport ya PAN size me crop, ya ek sheet par 8-20 photo.",
+ "Crop to passport or PAN size, or 8-20 photos on one sheet."],
+["Ek page ka saaf resume Hindi ya English me — PDF download karein.",
+ "A clean one-page resume in Hindi or English — download as PDF."],
+["/ Photo poori dikhe, kate nahi","/ Full photo visible, nothing cut"],
+["Photo upload karein — DP (1:1) ya Status (9:16) size me taiyaar ho jayegi. Khali jagah par wahi photo blur karke bhari jati hai, isliye chehra ya photo ka koi hissa kat-ta nahi.",
+ "Upload a photo — it will be made in DP (1:1) or Status (9:16) size. Empty space is filled with a blurred copy of the same photo, so your face and photo are never cut."],
+["Kya banana hai?","What do you want to make?"],
+["DP photo — chaukor 1080 × 1080","DP photo — square 1080 × 1080"],
+["Status photo — lambi 1080 × 1920","Status photo — tall 1080 × 1920"],
+["Khali jagah me kya ho?","What should fill the empty space?"],
+["Blur background — photo poori dikhegi","Blur background — full photo stays visible"],
+["Poori screen bharein — kinare kat sakte hain","Fill the whole screen — edges may be cut"],
+["Safed background","White background"],
+["Kaala background","Black background"],
+["Photo kitni badi ho?","How big should the photo be?"],
+["Blur kitna ho?","How much blur?"],
+["Photo upar-neeche karein","Move photo up or down"],
+["WhatsApp photo ka preview","Preview of your WhatsApp photo"],
+["/ Crop aur print size","/ Crop and print size"],
+["Apni photo ko passport ya PAN size me crop karein, ya print shop ke liye ek sheet par kai photo banayein. Dhyaan dein: yeh tool Aadhaar ya PAN card nahi banata — sirf aapki photo ko sahi size me karta hai.",
+ "Crop your photo to passport or PAN size, or make many photos on one sheet for the print shop. Please note: this tool does not make an Aadhaar or PAN card — it only sizes your photo correctly."],
+["Chehra saaf dikhne wali photo best rahegi","A photo with a clearly visible face works best"],
+["Ek passport photo — 3.5 × 4.5 cm","One passport photo — 3.5 × 4.5 cm"],
+["Ek PAN size photo — 2.5 × 3.5 cm","One PAN size photo — 2.5 × 3.5 cm"],
+["Print sheet 4 × 6 inch — 8 passport photo","Print sheet 4 × 6 inch — 8 passport photos"],
+["Print sheet A4 — 20 passport photo","Print sheet A4 — 20 passport photos"],
+["Chehra kitna bada ho?","How big should the face be?"],
+["Photo daayein-baayein karein","Move photo left or right"],
+["Plain background wali photo par sabse achha kaam karta hai","Works best on a photo with a plain background"],
+["Taiyaar photo ya print sheet ka preview","Preview of the ready photo or print sheet"],
+["/ Ek page ka resume, PDF me","/ One-page resume, as a PDF"],
+["Neeche apni jaankari bharein — saath me resume banta dikhega. Taiyaar hone par PDF download karke print kar sakte hain ya WhatsApp par bhej sakte hain.",
+ "Fill in your details below — your resume will appear beside the form. When it is ready, download the PDF to print it or send it on WhatsApp."],
+["Poora naam","Full name"],
+["Apna poora naam likhein","Write your full name"],
+["Kaam / Job title","Work / Job title"],
+["Jaise: Sales Executive","Example: Sales Executive"],
+["Mobile number","Mobile number"],
+["10 ank ka mobile number","10-digit mobile number"],
+["Aapka email","Your email"],
+["Sheher","City"],
+["Jaise: Lucknow, UP","Example: Lucknow, UP"],
+["Resume ki bhasha","Resume language"],
+["Apne baare me","About yourself"],
+["(2-3 line)","(2-3 lines)"],
+["Apne kaam aur tajurbe ke baare me 2-3 line likhein","Write 2-3 lines about your work and experience"],
+["Padhai","Education"],
+["(har line me ek)","(one per line)"],
+["Jaise: 12th Pass — 2024","Example: 12th Pass — 2024"],
+["Kaam ka anubhav","Work experience"],
+["Jaise: Dukaan par sales ka kaam — 2 saal","Example: Sales work at a shop — 2 years"],
+["(comma se alag karein)","(separate with commas)"],
+["Jaise: Computer, Tally, Driving","Example: Computer, Tally, Driving"],
+["Bhashayein","Languages"],
+["Jaise: Hindi, English","Example: Hindi, English"],
+["Resume PDF download karein","Download resume PDF"],
+["Bilkul free · Login nahi · Jaankari device me hi rehti hai","Completely free · No login · Your details stay on your device"],
+["Taiyaar hai — Status size ","Ready — Status size "],
+["Taiyaar hai — DP size ","Ready — DP size "],
+[". Download karke WhatsApp par laga dein.",". Download it and set it on WhatsApp."],
+["PAN size photo taiyaar hai — 2.5 × 3.5 cm (295 × 413 pixel)","PAN size photo is ready — 2.5 × 3.5 cm (295 × 413 pixels)"],
+["Print sheet taiyaar hai — 4 × 6 inch par 8 passport photo","Print sheet is ready — 8 passport photos on 4 × 6 inch"],
+["Print sheet taiyaar hai — A4 par 20 passport photo","Print sheet is ready — 20 passport photos on A4"],
+["Passport photo taiyaar hai — 3.5 × 4.5 cm (413 × 531 pixel)","Passport photo is ready — 3.5 × 4.5 cm (413 × 531 pixels)"],
+["Print shop par sheet ka size bata dein — halki line par kaatne se har photo sahi size ki niklegi.",
+ "Tell the print shop the sheet size — cutting along the light lines gives every photo in the correct size."],
+["Chehra beech me na ho to upar wale slider se theek kar lein.",
+ "If the face is not centred, adjust it with the sliders above."],
+["Pehle apna poora naam likhein — bina naam ke resume nahi banega.",
+ "First write your full name — a resume cannot be made without a name."],
+["Resume PDF ban rahi hai…","Making your resume PDF…"],
+["Resume PDF download ho gayi (","Resume PDF downloaded ("],
+["), par jaankari ek page se zyada thi — kuch hissa kat gaya hoga. Thoda kam likhkar dobara banayein.",
+ "), but the details were more than one page — some part may be cut. Write a little less and make it again."],
+["✓ Resume taiyaar hai — ek page ki PDF (","✓ Your resume is ready — the one-page PDF ("],
+[") download ho gayi. Ise print kar sakte hain ya WhatsApp par bhej sakte hain.",
+ ") has downloaded. You can print it or send it on WhatsApp."],
+["Resume PDF nahi bani. Dobara try karein.","The resume PDF could not be made. Please try again."]
+);
 PHRASES.sort((a,b)=>b[0].length-a[0].length);
 /* Devanagari Hindi: Hinglish line -> हिंदी line */
 const DEV_PHRASES=[
@@ -3603,6 +4154,94 @@ DEV_PHRASES.push(
 );
 DEV_PHRASES.push(["Form (exam)","फॉर्म (परीक्षा)"]);
 DEV_PHRASES.push(["Photo-Signature banayein (upar wala tool)","फ़ोटो-हस्ताक्षर बनाएँ (ऊपर वाला टूल)"]);
+DEV_PHRASES.push(
+["WhatsApp DP, Aadhaar/PAN photo, resume, Exact KB, PDF aur umar — jo kaam hai, woh tool chunein. Sab kuch free hai, login nahi chahiye.",
+ "WhatsApp DP, आधार/PAN फ़ोटो, रिज़्यूमे, Exact KB, PDF और उम्र — जो काम है, वह टूल चुनें। सब कुछ मुफ़्त है, लॉगिन नहीं चाहिए।"],
+["WhatsApp DP / Status","WhatsApp DP / स्टेटस"],
+["DP ya Status size me photo — blur background ke saath, photo kate nahi.",
+ "DP या स्टेटस साइज़ में फ़ोटो — ब्लर बैकग्राउंड के साथ, फ़ोटो कटे नहीं।"],
+["Aadhaar / PAN Photo","आधार / PAN फ़ोटो"],
+["Passport ya PAN size me crop, ya ek sheet par 8-20 photo.",
+ "पासपोर्ट या PAN साइज़ में क्रॉप, या एक शीट पर 8-20 फ़ोटो।"],
+["Resume Maker","रिज़्यूमे मेकर"],
+["Ek page ka saaf resume Hindi ya English me — PDF download karein.",
+ "एक पेज का साफ़ रिज़्यूमे हिंदी या अंग्रेज़ी में — PDF डाउनलोड करें।"],
+["/ Photo poori dikhe, kate nahi","/ फ़ोटो पूरी दिखे, कटे नहीं"],
+["Photo upload karein — DP (1:1) ya Status (9:16) size me taiyaar ho jayegi. Khali jagah par wahi photo blur karke bhari jati hai, isliye chehra ya photo ka koi hissa kat-ta nahi.",
+ "फ़ोटो अपलोड करें — DP (1:1) या स्टेटस (9:16) साइज़ में तैयार हो जाएगी। खाली जगह पर वही फ़ोटो ब्लर करके भरी जाती है, इसलिए चेहरा या फ़ोटो का कोई हिस्सा कटता नहीं।"],
+["Kya banana hai?","क्या बनाना है?"],
+["DP photo — chaukor 1080 × 1080","DP फ़ोटो — चौकोर 1080 × 1080"],
+["Status photo — lambi 1080 × 1920","स्टेटस फ़ोटो — लंबी 1080 × 1920"],
+["Khali jagah me kya ho?","खाली जगह में क्या हो?"],
+["Blur background — photo poori dikhegi","ब्लर बैकग्राउंड — फ़ोटो पूरी दिखेगी"],
+["Poori screen bharein — kinare kat sakte hain","पूरी स्क्रीन भरें — किनारे कट सकते हैं"],
+["Safed background","सफ़ेद बैकग्राउंड"],
+["Kaala background","काला बैकग्राउंड"],
+["Photo kitni badi ho?","फ़ोटो कितनी बड़ी हो?"],
+["Blur kitna ho?","ब्लर कितना हो?"],
+["Photo upar-neeche karein","फ़ोटो ऊपर-नीचे करें"],
+["WhatsApp photo ka preview","WhatsApp फ़ोटो का प्रीव्यू"],
+["/ Crop aur print size","/ क्रॉप और प्रिंट साइज़"],
+["Apni photo ko passport ya PAN size me crop karein, ya print shop ke liye ek sheet par kai photo banayein. Dhyaan dein: yeh tool Aadhaar ya PAN card nahi banata — sirf aapki photo ko sahi size me karta hai.",
+ "अपनी फ़ोटो को पासपोर्ट या PAN साइज़ में क्रॉप करें, या प्रिंट दुकान के लिए एक शीट पर कई फ़ोटो बनाएँ। ध्यान दें: यह टूल आधार या PAN कार्ड नहीं बनाता — सिर्फ़ आपकी फ़ोटो को सही साइज़ में करता है।"],
+["Chehra saaf dikhne wali photo best rahegi","चेहरा साफ़ दिखने वाली फ़ोटो सबसे अच्छी रहेगी"],
+["Ek passport photo — 3.5 × 4.5 cm","एक पासपोर्ट फ़ोटो — 3.5 × 4.5 cm"],
+["Ek PAN size photo — 2.5 × 3.5 cm","एक PAN साइज़ फ़ोटो — 2.5 × 3.5 cm"],
+["Print sheet 4 × 6 inch — 8 passport photo","प्रिंट शीट 4 × 6 इंच — 8 पासपोर्ट फ़ोटो"],
+["Print sheet A4 — 20 passport photo","प्रिंट शीट A4 — 20 पासपोर्ट फ़ोटो"],
+["Chehra kitna bada ho?","चेहरा कितना बड़ा हो?"],
+["Photo daayein-baayein karein","फ़ोटो दाएँ-बाएँ करें"],
+["Plain background wali photo par sabse achha kaam karta hai","सादे बैकग्राउंड वाली फ़ोटो पर सबसे अच्छा काम करता है"],
+["Taiyaar photo ya print sheet ka preview","तैयार फ़ोटो या प्रिंट शीट का प्रीव्यू"],
+["/ Ek page ka resume, PDF me","/ एक पेज का रिज़्यूमे, PDF में"],
+["Neeche apni jaankari bharein — saath me resume banta dikhega. Taiyaar hone par PDF download karke print kar sakte hain ya WhatsApp par bhej sakte hain.",
+ "नीचे अपनी जानकारी भरें — साथ में रिज़्यूमे बनता दिखेगा। तैयार होने पर PDF डाउनलोड करके प्रिंट कर सकते हैं या WhatsApp पर भेज सकते हैं।"],
+["Poora naam","पूरा नाम"],
+["Apna poora naam likhein","अपना पूरा नाम लिखें"],
+["Kaam / Job title","काम / Job title"],
+["Jaise: Sales Executive","जैसे: Sales Executive"],
+["Mobile number","मोबाइल नंबर"],
+["10 ank ka mobile number","10 अंकों का मोबाइल नंबर"],
+["Aapka email","आपका ईमेल"],
+["Sheher","शहर"],
+["Jaise: Lucknow, UP","जैसे: Lucknow, UP"],
+["Resume ki bhasha","रिज़्यूमे की भाषा"],
+["Apne baare me","अपने बारे में"],
+["(2-3 line)","(2-3 पंक्तियाँ)"],
+["Apne kaam aur tajurbe ke baare me 2-3 line likhein","अपने काम और अनुभव के बारे में 2-3 पंक्तियाँ लिखें"],
+["Padhai","पढ़ाई"],
+["(har line me ek)","(हर पंक्ति में एक)"],
+["Jaise: 12th Pass — 2024","जैसे: 12th Pass — 2024"],
+["Kaam ka anubhav","काम का अनुभव"],
+["Jaise: Dukaan par sales ka kaam — 2 saal","जैसे: दुकान पर सेल्स का काम — 2 साल"],
+["(comma se alag karein)","(कॉमा से अलग करें)"],
+["Jaise: Computer, Tally, Driving","जैसे: Computer, Tally, Driving"],
+["Bhashayein","भाषाएँ"],
+["Jaise: Hindi, English","जैसे: Hindi, English"],
+["Resume PDF download karein","रिज़्यूमे PDF डाउनलोड करें"],
+["Bilkul free · Login nahi · Jaankari device me hi rehti hai","बिल्कुल मुफ़्त · लॉगिन नहीं · जानकारी डिवाइस में ही रहती है"],
+["Taiyaar hai — Status size ","तैयार है — स्टेटस साइज़ "],
+["Taiyaar hai — DP size ","तैयार है — DP साइज़ "],
+[". Download karke WhatsApp par laga dein.","। डाउनलोड करके WhatsApp पर लगा दें।"],
+["PAN size photo taiyaar hai — 2.5 × 3.5 cm (295 × 413 pixel)","PAN साइज़ फ़ोटो तैयार है — 2.5 × 3.5 cm (295 × 413 पिक्सेल)"],
+["Print sheet taiyaar hai — 4 × 6 inch par 8 passport photo","प्रिंट शीट तैयार है — 4 × 6 इंच पर 8 पासपोर्ट फ़ोटो"],
+["Print sheet taiyaar hai — A4 par 20 passport photo","प्रिंट शीट तैयार है — A4 पर 20 पासपोर्ट फ़ोटो"],
+["Passport photo taiyaar hai — 3.5 × 4.5 cm (413 × 531 pixel)","पासपोर्ट फ़ोटो तैयार है — 3.5 × 4.5 cm (413 × 531 पिक्सेल)"],
+["Print shop par sheet ka size bata dein — halki line par kaatne se har photo sahi size ki niklegi.",
+ "प्रिंट दुकान पर शीट का साइज़ बता दें — हल्की लाइन पर काटने से हर फ़ोटो सही साइज़ की निकलेगी।"],
+["Chehra beech me na ho to upar wale slider se theek kar lein.",
+ "चेहरा बीच में न हो तो ऊपर वाले स्लाइडर से ठीक कर लें।"],
+["Pehle apna poora naam likhein — bina naam ke resume nahi banega.",
+ "पहले अपना पूरा नाम लिखें — बिना नाम के रिज़्यूमे नहीं बनेगा।"],
+["Resume PDF ban rahi hai…","रिज़्यूमे PDF बन रही है…"],
+["Resume PDF download ho gayi (","रिज़्यूमे PDF डाउनलोड हो गई ("],
+["), par jaankari ek page se zyada thi — kuch hissa kat gaya hoga. Thoda kam likhkar dobara banayein.",
+ "), पर जानकारी एक पेज से ज़्यादा थी — कुछ हिस्सा कट गया होगा। थोड़ा कम लिखकर दोबारा बनाएँ।"],
+["✓ Resume taiyaar hai — ek page ki PDF (","✓ रिज़्यूमे तैयार है — एक पेज की PDF ("],
+[") download ho gayi. Ise print kar sakte hain ya WhatsApp par bhej sakte hain.",
+ ") डाउनलोड हो गई। इसे प्रिंट कर सकते हैं या WhatsApp पर भेज सकते हैं।"],
+["Resume PDF nahi bani. Dobara try karein.","रिज़्यूमे PDF नहीं बनी। दोबारा कोशिश करें।"]
+);
 DEV_PHRASES.sort((a,b)=>b[0].length-a[0].length);
 function translateStr(str,target){
   const table=target==="hi"?DEV_PHRASES:PHRASES;
@@ -3636,7 +4275,7 @@ function noteOrigAttr(el,attr){
 }
 function skipNode(node){
   const el=node.nodeType===1?node:node.parentElement;
-  return !el||el.closest("script,style,.lang-seg,.filelist .nm");
+  return !el||el.closest("script,style,.lang-seg,.filelist .nm,.no-i18n");
 }
 function applyLangTo(root){
   translating=true;
@@ -3709,7 +4348,7 @@ new MutationObserver(mutations=>{
 }).observe(document.body,{childList:true,subtree:true,characterData:true,
   attributes:true,attributeFilter:["placeholder","aria-label","alt","title"]});
 function setLang(next,save){
-  lang=(next==="en"||next==="hi"||next==="hinglish")?next:"en";
+  lang=(next==="en"||next==="hi"||next==="hinglish")?next:"hinglish";
   document.documentElement.lang=lang==="hi"?"hi":lang==="en"?"en":"hi-Latn";
   document.querySelectorAll(".lang-seg button").forEach(b=>
     b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));
@@ -3720,6 +4359,10 @@ function setLang(next,save){
      Exam/document nahi badla, isliye upload ki hui file nahi hategi. */
   renderDocs();applySpec();
   if(typeof ageCalc==="function")ageCalc();
+  if(typeof resumePreview==="function"){
+    if(!rsLangTouched)$("rsLang").value=lang;
+    resumePreview();
+  }
   applyLangTo(document.body);
   if(save){try{localStorage.setItem("formready-lang",lang);}catch(e){}}
 }
@@ -3738,10 +4381,10 @@ try{
 renderDocs();applySpec();
 try{
   const savedLang=localStorage.getItem("formready-lang");
-  /* Pehli baar (koi saved pasand nahi) English select rahegi;
+  /* Pehli baar (koi saved pasand nahi) Hinglish select rahegi;
      baad me user ki chuni hui bhasha hi khulegi. */
-  setLang((savedLang==="en"||savedLang==="hi"||savedLang==="hinglish")?savedLang:"en",false);
-}catch(e){setLang("en",false);}
+  setLang((savedLang==="en"||savedLang==="hi"||savedLang==="hinglish")?savedLang:"hinglish",false);
+}catch(e){setLang("hinglish",false);}
 </script>
 </body>
 </html>
